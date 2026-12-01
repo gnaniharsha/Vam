@@ -1,0 +1,10 @@
+_v1/
+preview/
+_check-*.png
+_cuptest.html
+assets/photos/src-*.jpg
+assets/vendor/three.module.min.js
+node_modules/
+*.zip
+.DS_Store
+Thumbs.db
